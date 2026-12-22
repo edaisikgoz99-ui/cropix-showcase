@@ -38,7 +38,7 @@ The seven detailed application previews below were rendered from the actual Flut
 
 | Risk analysis | Heatmap rendering | Recorded simulated scan |
 | :---: | :---: | :---: |
-| <img src="crop-risk.png" alt="Synthetic risk example" width="250"> | <img src="heatmap-demo.png" alt="Field detail with parcel heatmap" width="250"> | <img src="field-scan.png" alt="Recorded simulated field scan" width="250"> |
+| <img src="crop-risk.png" alt="Synthetic risk example" width="250"> | <img src="field-map-heatmap.png" alt="Field detail with parcel heatmap" width="250"> | <img src="field-scan.png" alt="Recorded simulated field scan" width="250"> |
 | Weather-related risk example | Actual field-detail map: parcel boundary and synthetic disease heat layer; offline agricultural background, no live map coordinates | Captured app recording; coordinate rows redacted |
 
 ## System architecture
