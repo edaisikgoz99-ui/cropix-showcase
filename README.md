@@ -174,8 +174,10 @@ The interface was rendered with isolated local Flutter fixture tests. In the bro
 
 ## Research and presentations
 
-- **AI-Based Multimodal Plant Disease Detection and Decision Support System** — proceedings publication and presentation at the International Scientific Research and Sustainability Congress (AKAP International Academic Platform), May 2026.
+- **First-author full-text academic publication:** Işıkgöz, E., Gezici Geçer, B., & Turan, E. (2026). *AI-Based Multimodal Plant Disease Detection and Decision Support System*. International Congress on Scientific Research and Sustainability Full-Text Book, pp. 1053–1066, published June 12, 2026. ISBN 978-625-90500-0-3. [Read the paper (PDF)](https://api.akapkongre.com/uploads/ee37f361-44df-4854-a906-9b99ad569a45.pdf#page=1163) · [Official congress e-book](https://akapkongre.com/13/e-kitap) · [University announcement](https://www.osmaniye.edu.tr/tr/mdbf/bmb/haberler/16965-bolumumuzden-akap-kongresi-ne-yogun-katilim).
+  - The study, presented May 15–16, 2026 in Osmaniye, describes the CropMedic research prototype of the Cropix project. Published test results: MobileNetV2 image model 87.83% accuracy (weighted F1 0.8798); Turkish symptom NLP model 96.22% accuracy (macro F1 0.9623). These are the reported results of the published prototype, not independently validated production results.
 - **Cropix — AI-Powered Plant Disease Detection** — COY21 panel presentation (YOUNGO/UNFCCC), Antalya, November 2026.
+- **Yarınlara Söz Program, Cohort 4** — Certificate of Achievement from SistersLab and Hepsiburada, December 2026; Cropix business model and go-to-market strategy developed during the program.
 
 ## Repository scope
 
