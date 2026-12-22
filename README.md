@@ -1,38 +1,45 @@
-# Cropix — Plant Disease Screening
+# Cropix | AI-powered agriculture
 
-A mobile decision-support application for field crops. Cropix combines image classification with field-based records so users can screen symptoms on a phone and revisit previous results, even when internet access is limited.
+**Offline plant disease screening · Field monitoring · Agricultural decision support**
 
-## What I built
+Cropix is a mobile decision-support product for field crops, combining on-device image classification, symptom-text analysis and field history. I developed the Flutter application and integrated the machine learning pipeline. Model results are preliminary screening information, not a definitive diagnosis or treatment prescription.
 
-- Trained and evaluated a MobileNetV2 image classifier with Python, TensorFlow and Keras.
-- Converted the trained model to TensorFlow Lite and integrated inference into a Flutter/Dart application.
-- Developed offline screening and field-based monitoring workflows.
-- Designed the application to present model output as preliminary information rather than a definitive diagnosis or treatment instruction.
+## Product experience
+
+| Welcome / onboarding | Simulated field scan |
+| :---: | :---: |
+| ![Cropix onboarding](welcome.png) | ![Recorded Cropix field scan](field-scan.png) |
+| Actual mobile application | Recorded simulated scan; coordinate rows redacted |
+
+## System architecture
+
+![Architecture diagram](architecture.svg)
+
+| Layer | Implementation |
+| --- | --- |
+| Mobile client | Flutter · Dart · route-based feature pages |
+| Image inference | MobileNetV2 · TensorFlow Lite · 224×224 input |
+| Text inference | TF-IDF / n-grams · class probability estimation |
+| Fusion | Image + symptom-text model outputs · confidence logic |
+| Field management | Map, history, heatmaps, risk and weather |
+| Solution Center | Partner map, provider profiles, product comparison, engineer escalation |
+| Assistant | Cicix · wake-word and speech interactions |
+| Services | Firebase Authentication / Firestore, FastAPI field-scan simulation |
+
+The source includes solution-center, partner-map, partner-profile, product-comparison and engineering-escalation pages. The field-scan demo is a simulation; it does not document real drone deployment.
 
 ## Model evaluation
 
-| Metric | Result |
+| Metric | Reported result |
 | --- | ---: |
 | Training images | 28,513 |
 | Validation images | 7,119 |
-| Validation accuracy | 90.53% |
-| Separate external test | 600 images |
+| Image-model validation accuracy | 90.53% |
+| Independent external test | 600 images |
 | External test accuracy | 88% |
+| NLP macro F1 | 96.23% |
 
-Results describe the evaluated model and datasets, not performance on every farm or in every lighting condition.
-
-## Technical architecture
-
-```mermaid
-flowchart LR
-    A[Leaf photo] --> B[Image preprocessing]
-    B --> C[MobileNetV2 with TFLite]
-    C --> D[Class probabilities]
-    D --> E[Flutter screening result]
-    E --> F[Field-based history]
-```
-
-**Stack:** Flutter · Dart · Python · TensorFlow · Keras · TensorFlow Lite · Firebase
+Reported evaluation results apply to the tested datasets, not all on-farm conditions.
 
 ## Research and presentations
 
@@ -41,4 +48,4 @@ flowchart LR
 
 ## Repository scope
 
-This repository is a technical showcase. The [CropDiseaseAI repository](https://github.com/edaisikgoz99-ui/CropDiseaseAI) contains an earlier wheat-disease model and training/inference scripts. It should not be mistaken for the complete Cropix mobile application. The complete application is not included here.
+This public repository presents the engineering architecture and authentic app visuals. The application source is maintained separately in the private Cropix repository. Credentials, private field records, and training datasets are not published here.
