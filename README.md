@@ -20,7 +20,7 @@ Cropix is a mobile decision-support application for field-crop producers, combin
 
 ## Screen gallery
 
-The seven detailed application previews below were rendered from the actual Flutter widgets locally using synthetic fixture data. Partner names, scores, fields, weather and risk values are examples, not real customer/partner data or proof of model accuracy.
+The seven detailed application previews below were rendered from the actual Flutter widgets locally using synthetic fixture data. Partner names, scores, fields, weather and risk values are examples, not real customer/partner data or proof of model accuracy. The heatmap is rendered on the actual field-detail screen with an example parcel and an offline agricultural artwork background, not identifiable satellite imagery.
 
 ### Application overview and Solution Center
 
@@ -38,8 +38,8 @@ The seven detailed application previews below were rendered from the actual Flut
 
 | Risk analysis | Heatmap rendering | Recorded simulated scan |
 | :---: | :---: | :---: |
-| <img src="crop-risk.png" alt="Synthetic risk example" width="250"> | <img src="heatmap-demo.png" alt="Synthetic disease heatmap layer" width="250"> | <img src="field-scan.png" alt="Recorded simulated field scan" width="250"> |
-| Weather-related risk example | Actual heatmap widget, three synthetic points; no live basemap | Captured app recording; coordinate rows redacted |
+| <img src="crop-risk.png" alt="Synthetic risk example" width="250"> | <img src="heatmap-demo.png" alt="Field detail with parcel heatmap" width="250"> | <img src="field-scan.png" alt="Recorded simulated field scan" width="250"> |
+| Weather-related risk example | Actual field-detail map: parcel boundary and synthetic disease heat layer; offline agricultural background, no live map coordinates | Captured app recording; coordinate rows redacted |
 
 ## System architecture
 
@@ -75,7 +75,7 @@ Results apply to the evaluated datasets, not every field or lighting condition. 
 
 ## Verification
 
-The interface was rendered with isolated local Flutter fixture tests. In the broad preview run, 18 tests passed and two assertions failed; the additional diagnosis and heatmap fixture tests passed (2/2). This confirms the captured UI render paths, not an end-to-end production or field validation.
+The interface was rendered with isolated local Flutter fixture tests. In the broad preview run, 18 tests passed and two assertions failed; the additional diagnosis and heatmap fixture tests passed (2/2), and both isolated field-map capture tests passed. This confirms the captured UI render paths, not an end-to-end production or field validation.
 
 ## Research and presentations
 
